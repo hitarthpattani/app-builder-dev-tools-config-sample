@@ -56,8 +56,7 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
-
-    "test:ci": "jest --ci --coverage --watchAll=false",
+    "test:ci": "npm run build:all && jest --ci --coverage --watchAll=false",
     "security:audit": "npm audit --audit-level moderate",
     "security:audit:high": "npm audit --audit-level high",
     "security:audit:critical": "npm audit --audit-level critical",
