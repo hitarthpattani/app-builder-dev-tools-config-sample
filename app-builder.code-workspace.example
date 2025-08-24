@@ -1,0 +1,139 @@
+{
+    "folders": [
+      {
+        "path": "."
+      }
+    ],
+    "settings": {
+      "terminal.integrated.defaultProfile.osx": "zsh",
+      "terminal.integrated.profiles.osx": {
+        "zsh": {
+          "path": "/bin/zsh",
+          "args": ["-l", "-i"]
+        }
+      }
+    },
+    "tasks": {
+      "version": "2.0.0",
+      "tasks": [
+        {
+            "type": "shell",
+            "label": "aio:app:run",
+            "command": "aio app run",
+            "group": {
+              "kind": "build",
+              "isDefault": false
+            },
+            "presentation": {
+              "echo": true,
+              "reveal": "always",
+              "focus": false,
+              "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+          "type": "shell",
+          "label": "dev:validate",
+          "command": "npm run dev:validate",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": ["$eslint-stylish"]
+        },
+        {
+          "type": "shell",
+          "label": "dev:fix",
+          "command": "npm run lint:fix && npm run format",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": ["$eslint-stylish"]
+        },
+        {
+          "type": "shell",
+          "label": "aio:where",
+          "command": "aio where",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": []
+        },
+        {
+          "type": "shell",
+          "label": "aio:config:clear",
+          "command": "aio config clear",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": []
+        },
+        {
+          "type": "shell",
+          "label": "aio:setup:environment",
+          "command": "aio console org select && aio console project select && aio console workspace select",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": []
+        },
+        {
+          "type": "shell",
+          "label": "aio:login",
+          "command": "aio login",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": []
+        },
+        {
+          "type": "shell",
+          "label": "aio:logout",
+          "command": "aio logout",
+          "group": "build",
+          "presentation": {
+            "echo": true,
+            "reveal": "always",
+            "focus": false,
+            "panel": "shared"
+          },
+          "problemMatcher": []
+        }
+      ]
+    },
+    "extensions": {
+      "recommendations": [
+        "actboy168.tasks",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "eamodio.gitlens",
+        "ms-vscode.vscode-typescript-next",
+        "bradlc.vscode-tailwindcss",
+        "ms-vscode.vscode-json"
+      ]
+    }
+  }

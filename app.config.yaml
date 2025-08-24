@@ -1,0 +1,31 @@
+application:
+  actions: actions
+  web: web-src
+  runtimeManifest:
+    packages:
+      app-builder-catalog-integration:
+        license: Apache-2.0
+        actions:
+          generic:
+            function: build/actions/generic/index.js
+            web: 'yes'
+            runtime: nodejs:22
+            inputs:
+              LOG_LEVEL: debug
+            annotations:
+              require-adobe-auth: true
+              final: true
+          publish-events:
+            function: build/actions/publish-events/index.js
+            web: 'yes'
+            runtime: nodejs:22
+            inputs:
+              LOG_LEVEL: debug
+              apiKey: $SERVICE_API_KEY
+            annotations:
+              require-adobe-auth: true
+              final: true
+
+  hooks:
+    pre-app-build: ./hooks/pre-app-build.js
+    pre-app-deploy: ./hooks/pre-app-deploy.js

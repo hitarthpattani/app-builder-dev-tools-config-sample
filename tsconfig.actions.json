@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./build/actions",
+    "rootDir": "./actions",
+    "module": "commonjs",
+    "target": "es2020",
+    "declaration": false,
+    "sourceMap": false,
+    "removeComments": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "noEmit": false
+  },
+  "include": ["actions/**/*"],
+  "exclude": [
+    "actions/**/*.js",
+    "node_modules"
+  ]
+}
